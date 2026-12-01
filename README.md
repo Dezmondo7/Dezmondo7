@@ -11,7 +11,7 @@ I am transitioning into a deeply technical role within the security ecosystem, l
 
 2025: Specialized in Defensive Security Operations, focusing on architectural hardening, credential lifecycle management, and secure API integration.
 
-2026: Cloud hosting and security solutions in AWS.
+2026: Building full stack cloud applications, securing the perimeter of the AWS cloud whilst following engineering best practises.
 
 ## 🛠️ Technical Toolkit
 ### 🔍 SIEM & Monitoring
